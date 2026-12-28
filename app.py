@@ -35,7 +35,7 @@ def analyze_read(file):
             )
             
     print("----------------------------------------")
-    output_file = "file_text.txt"
+    output_file = "book_text.txt"
     with open(output_file, "w", encoding="utf-8") as f:
         f.write("\n\n".join(page_text))
 
